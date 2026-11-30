@@ -18,6 +18,7 @@ According to Euler's law:
 $$e^{ai}=\cos(a)+\sin(a)i$$
 Then, we can know that 
 
+
 $$\text{ for }x^{n}=-1$$
 
 $$x=e^{(2k-1)\pi i /n} 1\leq\text{k}\leq n$$
