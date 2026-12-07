@@ -75,6 +75,7 @@ Structure: public inheritance / variable
 
 ## Reference /value
 *值得注意的是,reference和value的底层汇编完全一样，只是reference在语法上不允许赋值多次*
+
 ```C++
 // by reference pass the variable into the function (extend the function domain of the variable)
 
@@ -110,6 +111,35 @@ int main(){
 }
 ```
 
+```c++
+# include <iostream>  
+using namespace std;  
+  
+void testfuc (char = '*',int = 3);  
+void testfuc (int i){
+testfuc('*', i); //This is an example of overloading
+}
+  
+int main(){  
+char c = 'k';  
+int j = 5;  
+testfuc(c,j); // both arguments passed  
+testfuc(c); // only one argument passed  
+testfuc(); // no argument passed  
+  
+  
+  
+  
+}  
+void testfuc (char c, int i){  
+for (int j = 1; j<= i ; j++){  
+cout << c;  
+}  
+cout <<endl;  
+}  
+
+
+```
 
 ##  Sieve of Eratosthenes
 
