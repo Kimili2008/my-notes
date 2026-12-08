@@ -74,7 +74,10 @@ Structure: public inheritance / variable
 
 
 ## Reference /value
-*值得注意的是,reference和value的底层汇编完全一样，只是reference在语法上不允许赋值多次*
+*Pass by reference means the function creates a reference for the variable passed into the function. When the reference or variable is changed, both will change. 
+Physically, the address of reference and variable points at the same location.
+*Pass by value means the function passes a value into the function, which means the value is a constant and can't be changed.*
+
 
 ```C++
 // by reference pass the variable into the function (extend the function domain of the variable)
@@ -141,6 +144,9 @@ cout <<endl;
 
 ```
 
+
+
+
 ##  Sieve of Eratosthenes
 
 An efficient way to find primes
@@ -189,5 +195,50 @@ int SieveofEratosthenes(int N){
 
 Once any NP-complete problem is proven to be P problem, then P=NP
 (This question is worth a million dollars)
+# About arrays in C and C++
+```c++
+//A problem I was wrong : How to pass an array into a function?
 
+#include <iostream>
+using namespace std;
+int linearSearch (int array[],int value, int length){
+	for (int i = 0; i < length ; i++){
+		if (value == array[i]){
+			cout << "found" << endl;
+			return i;
+		}
+	}
+	return -1;
+}
 
+```
+
+```c++
+//How to pass multidimensional arrays in c++
+int linearSearch(int array[][2], int value ,int lenth){
+//code is basically the same
+}
+int main(){
+	array1[3][2] = {
+	{2,3},
+	{3,4},
+	{4,5}
+	};
+	linearSearch(array1, 5, 3);
+	return 0;
+
+}
+```
+
+```c++
+//How to send back arrays as output in C++
+void formarray(int array[][2], int length1){
+	int array[length1][length2];
+	for (int i = 0;i <= length1-1;i++){
+			array[i][0] = value;
+			array[i][1] = value; //because int array[][] is reference.
+			
+	}
+}
+
+```
