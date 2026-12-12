@@ -1,3 +1,38 @@
+
+## Bitmask and bitwise operations
+ & and 
+ | or 
+ ^ XOR
+ ~ not
+ << left shift
+ \>> right shift 
+
+
+if x is the power of 2
+x & (x-1) == 0
+note that this also holds for the case when x = 0
+if we want to check if the nth bit is 0
+x & (1 << k) == 0
+if we want to toggle the kth bit
+x ^ (1<<k) == 0
+if we want to set the kth bit
+x | (1<<k) == 0
+Unset the kth bit
+x & ~(1<<k) == 0
+
+
+- Bitmask
+Find the subset of the whole set
+```C++
+int x[2] = {10,20}
+for (int mask = 0, mask < 4, mask++){
+if ((mask ^ 0b01) == 0 ){
+cout << x[1];}
+elseif ((mask ^ 0b11) == 0){
+cout << x[1] << x[0];}
+}
+```
+
 ## Fast input/output
 
 Cin is by default tied to cout. This means whenever you input something, your program checks whether your buffer is empty or not.
@@ -47,3 +82,27 @@ int main(){
 
 }
 ```
+
+### 以后怎么启动调试
+
+1. 在 VS Code 打开整个 **`Competitive-Programming`** 文件夹。通用调试配置在这一层的 `.vscode` 里。
+2. 打开要调试的 `.cpp`，点行号左边打一个**红色断点**。
+3. 点右上角的小虫子 **Debug C/C++ File**。如果让你选编译器，选 **`clang++`**。
+4. 把测试数据输到**弹出来的 Mac 终端**。停住后回到 VS Code，鼠标悬停在变量上，或在左侧 **Variables → Locals** 看值。
+
+### 停住以后怎么操作
+
+**红点**是你希望停的位置，**黄线**是下一条要执行的语句。
+
+|按钮|作用|
+|---|---|
+|**Continue**|跑到下一个断点，或运行结束|
+|**Step Over**|执行当前行，函数调用也一次跑完|
+|**Step Into**|进入当前行调用的函数|
+|**Step Out**|跑完当前函数，回到调用它的地方|
+
+### 用背包代码练习
+
+想看 `mask` 和 `i` 谁在变，就在**内层循环**里打断点，然后用 **Step Over**。这次的 bug 就是内层循环写了 `mask++`，导致 `i` 一直是 `0`。修成 `++i` 后，把断点放在**第 29 行的容量判断**，就能看到每个子集算完后的 `weightsum`。
+
+竞赛里最实用的一招：**先手算一个小样例，再找变量第一次和预期对不上的地方。**
