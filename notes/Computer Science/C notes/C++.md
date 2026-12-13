@@ -33,6 +33,14 @@ cout << x[1] << x[0];}
 }
 ```
 
+
+## The Remainder Theorem
+gcd (a,b) = gcd(b, a % b)
+a = qb + r
+if d1 divides  b and r, it divides a
+if d1 divides a and b, it divides r.
+So a, b  ; b, r have the same divisors
+Hence they have the same greatest common divisors
 ## Fast input/output
 
 Cin is by default tied to cout. This means whenever you input something, your program checks whether your buffer is empty or not.
