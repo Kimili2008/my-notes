@@ -1,0 +1,7 @@
+# 2026-12-21 紧急报告｜美国参议院通过先进芯片出口管制法案
+
+**信息截点为伦敦时间 08:00。** 美国参议院以一致同意方式通过 S.6088。措施涉及先进芯片许可、对芯片转运的追踪保障及与盟友协调设备出口管制。众议院本周官方议程列有 AI OVERWATCH、Chip Security 和 MATCH 的修订案。路透报道众院预计周一审议相关措施。仍需核对两院文本、总统签署及商务部实施范围和日期。 [参议院表决记录](https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm) · [参议院文本](https://www.govinfo.gov/content/pkg/CREC-2026-12-19/pdf/CREC-2026-12-19.pdf#page=80) · [众议院议程](https://docs.house.gov/floor/Default.aspx?date=2026-12-21) · [路透报道](https://www.aol.com/articles/senate-passes-export-control-legislation-222704000.html)
+
+**NVDA 论点仍在复核。** 上季对华持牌 Hopper 数据中心产品收入约 24 亿美元，但公司下一季指引已按中国数据中心计算收入为零编制。立法进展压低未来恢复销售的上行情景。若条款覆盖第三地区客户或延长许可流程，则需进一步下修可服务市场并检查库存、毛利和合规成本。若适用范围有限且产能可转给其他客户，近期现金流影响可能较小。AVGO、AMD 的风险取决于合同对应芯片和最终客户是否受限。MU 的直接影响须看客户采购和实际出货，重点仍是 NAND 需求、HBM 出货及库存周转。尚无产品级受限订单和毛利数据支持新的概率加权目标价。 [英伟达财报](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) · [电话会](https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf) · [美光财报](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/)
+
+**账户影响与行动。** 当日没有可访问的 Firstrade 标签页。最新可用的是 12 月 18 日 20:39 伦敦时间的历史核实记录，当时净清算值为 $16,847.27。按这个规模，组合 2% 约为 $337。若受影响的一组持仓有 $3,369 的净敞口并同向下跌 10%，静态冲击约为净值的 2%。实际敞口和实际账户损益待核。先确认持仓、挂单、交割及保证金期限。若仍有现金缺口，按已核实的超限敞口安排增量减仓。若现金达标且敞口在限额内，等众院表决、最终条款和公司指引再判断。下一次核查优先关注众院行动、许可证范围、库存减记和数据中心毛利。
