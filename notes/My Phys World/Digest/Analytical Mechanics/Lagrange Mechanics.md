@@ -1,3 +1,4 @@
+
 - Degree of freedom
 ![[Pasted image 20260429174428.png]]
 ![[Pasted image 20260429174453.png]]

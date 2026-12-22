@@ -1,0 +1,7 @@
+# 2026-12-22 紧急报告｜芯片出口管制法案通过两院
+
+**截至伦敦时间 08:00。** 12 月 21 日 21:33（伦敦时间），美国众议院以 **331 比 0** 通过 S.6088，此前参议院已通过。立法进度从单院通过推进到等待总统处理。截至本次核查，尚未核实总统签署或商务部实施公告。参议院公布文本显示，特定芯片的许可、国会通知和部分跨境远程算力使用均在管制范围内。远程访问规则预计在法案生效后 60 天内发布，具体门槛和适用范围以最终文本及规则为准。 [众议院点名表决](https://clerk.house.gov/Votes/2026382) · [参议院文本](https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html) · [美联社](https://apnews.com/article/c9e2cf6aa5d50855eb8328f43faa74f7)
+
+**NVDA 论点继续复核。** 英伟达最新季度指引已按中国数据中心计算收入为零编制。两院通过降低未来恢复直接销售的上行空间。若实施规则延伸至第三国云客户或远程访问，则应重估受影响的已签订单、库存转售能力、收款风险及毛利。若实施范围较窄，且受限订单能够转给其他客户，近期现金流影响可能有限。AVGO 和 AMD 须按具体芯片、客户及最终用途评估。MU 主要观察客户订单传导，跟踪 HBM 出货、NAND 订单和库存。尚缺受影响订单及利润数据，目标价与概率加权估值暂不更新。 [英伟达财报](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) · [英伟达 10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [美光财报](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/)
+
+**账户情景与行动。** 当日 Firstrade 标签页不可访问。以 12 月 18 日最后核实净值 $16,847.27 为例，若相关持仓敞口为 $3,369 并同向下跌 10%，静态冲击约为净值的 2%。当前敞口与实际损益待核实。先核对已结算现金、实际股数与未成交订单。若现金仍低于 30%，按超限敞口及可卖股数复算减仓。若结算现金达标且未超限，等待签署状态、商务部规则和公司披露再决定是否调整。宏观方面，周三伦敦时间 13:30 公布美国 PCE 和第三季度 GDP 终值。 [投资笔记](../Portfolio_AI.md) · [BEA 日程](https://www.bea.gov/news/schedule?full=1)
