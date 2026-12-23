@@ -114,3 +114,23 @@ int main(){
 想看 `mask` 和 `i` 谁在变，就在**内层循环**里打断点，然后用 **Step Over**。这次的 bug 就是内层循环写了 `mask++`，导致 `i` 一直是 `0`。修成 `++i` 后，把断点放在**第 29 行的容量判断**，就能看到每个子集算完后的 `weightsum`。
 
 竞赛里最实用的一招：**先手算一个小样例，再找变量第一次和预期对不上的地方。**
+
+
+## Containers
+
+### Vectors
+```C++
+#include <iostream>
+#include <vector>
+using namespace std;
+int main(){
+	vector<int> v1 = {1,2,3,4};
+	cout << v1[1] << endl; // -> 2
+	cout << v1.front() <<endl; // -> 1
+	cout << v1.back() << endl; // - > 4
+	cout << v1.size() << endl; // -> 4
+	v1.pushback(9); // adds an element to the end
+	cout << v1.capacity() << endl; // note that the capacity is the memory space used to hold the vector. It's stored in bytes. So if size is 9-16, then Capacity is always 16
+	v1.popback(); //note that when you remove an element from the back, the capacity won't change.(the space taken in memory won't change)
+}
+```
