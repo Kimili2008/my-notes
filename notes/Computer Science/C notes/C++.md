@@ -131,6 +131,91 @@ int main(){
 	cout << v1.size() << endl; // -> 4
 	v1.pushback(9); // adds an element to the end
 	cout << v1.capacity() << endl; // note that the capacity is the memory space used to hold the vector. It's stored in bytes. So if size is 9-16, then Capacity is always 16
-	v1.popback(); //note that when you remove an element from the back, the capacity won't change.(the space taken in memory won't change)
+	v1.popback(); //note that when you remove an element from the back, the capacity won't change, but the size will change.(the space taken in memory won't change)
+}
+
+```
+## Iterators
+- iterators are objects used to access elements of containers
+```c++
+int main(){
+	vector<int> numbers = {1,2,3,4,5};
+	//initialize an iterator
+	vector<int>::iterator itr = numbers.begin();
+	cout << "First element is "<< *itr << endl;
+	// let the iterator and let it point to the last element
+	itr = numbers.end()-1;
+	cout << "Last element is" << *itr << endl;
+	//C++ uses [begin, end) interval, so end is replaced by end-1 here.
 }
 ```
+
+C++ uses [begin, end) interval, so end is replaced by end-1 here.
+To access the last element use rbegin() or end()-1
+rend() is the reverse position of the end function
+
+note that \*v.end() \*v.rbegin() is a very stupid idea
+
+Iterators are a high abstraction of pointers and integers. They are not pointers.
+
+
+- input iterators
+```c++
+file[x] = *it;
+it == container.end()
+it++
+```
+only able to increment and add(can't minus)
+- output iterators
+```c++
+*it = file[x];
+*it++;
+```
+
+
+- Forward iterators
+//linked list
+```c++
+*it++;
+file[x] = *it;
+it = indexk;
+```
+- Bidirectional iterators
+//doubly linked list
+```c++
+*it ++;
+*it --;
+file[x] = *it;
+it = indexk
+```
+- Random Access iterators
+// array / vector/ list in python
+```c++
+it = it+n;//random access
+
+```
+
+Abilities
+Input ~ < forwad ~ < bidirectional ~ < random access ~
+Abilities
+Output ~
+## List
+- Doubly linked list
+- normal linked list
+
+## Queue
+- double-ended queue(can push and pop from both sides)
+- queue
+- priority queue (heap) //heap is a binary tree (whose father nodes are larger than childs, and is a complete binary tree) 
+The root must be the largest value.
+
+## Set
+
+- collections of unique elements that serve as keys.
+
+## Map
+- Set of pairs : {(k1 ; v1), (k2 ; v2), (k3, v3)}
+
+
+
+
