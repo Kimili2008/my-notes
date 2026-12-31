@@ -132,6 +132,18 @@ int main(){
 	v1.pushback(9); // adds an element to the end
 	cout << v1.capacity() << endl; // note that the capacity is the memory space used to hold the vector. It's stored in bytes. So if size is 9-16, then Capacity is always 16
 	v1.popback(); //note that when you remove an element from the back, the capacity won't change, but the size will change.(the space taken in memory won't change)
+	
+	
+	//iterating through the vector using an iterator
+	
+	vector<int> nums = {1,2,3,4,5};
+	vector<int>::iterator iter;
+	
+	for (iter = nums.begin(); iter != nums.end(); iter++){
+		cout << *iter << endl;
+	}
+	
+	
 }
 
 ```
@@ -217,5 +229,25 @@ The root must be the largest value.
 - Set of pairs : {(k1 ; v1), (k2 ; v2), (k3, v3)}
 
 
+## Tuple
 
+```C++
+#include <tuple>
+int main(){
+	tuple <int,string> person (1,"Kimi");
+	cout << get<1>person << endl;
+	get<1>person = "Jimmy";
+	cout << get<1>person << endl;
+	tuple <int,bool,long long, double> object;
+	object = maketuple(2,true,1145,1145.14);
+	
+	
+	
+	tuple <int, int> numbers (1,2);
+	int x,y;
+	tie(x,y) = numbers;
+	
+	
+}
+```
 
